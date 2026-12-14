@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Meta Tags -->
+  <title>Marco Antonio Sánchez | Ingeniería Biotecnológica, Bioprocesos e IA Aplicada</title>
+  <meta name="description" content="Portafolio de Marco Antonio Sánchez: Ingeniería Biotecnológica (IPN), embajador estudiantil de Google, bioprocesos, Python e IA aplicada.">
+  <meta name="keywords" content="Ingeniería Biotecnológica, Diseño de Bioprocesos, Cultivo de Tejidos Vegetales, Inteligencia Artificial Aplicada, Automatización en Python, Google Gemini, Embajador Estudiantil de Google, Divulgación Científica, Análisis de Datos Científicos, Innovación STEM">
+  <meta name="author" content="Marco Antonio Sánchez López">
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Marco Antonio Sánchez | Ingeniería Biotecnológica, Bioprocesos e IA Aplicada">
+  <meta property="og:description" content="Portafolio de Marco Antonio Sánchez: Ingeniería Biotecnológica (IPN), embajador estudiantil de Google, bioprocesos, Python e IA aplicada.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            abyss: '#070B14',
+            midnight: '#0F172A',
+            navytech: '#1E3A5F',
+            forest: '#4A7C59',
+            emeraldtech: '#10B981',
+            cyantech: '#06B6D4',
+            cream: '#F1F5F9',
+            gblue: '#4285F4',
+            gred: '#EA4335',
+            gyellow: '#FBBC05',
+            ggreen: '#34A853',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #070B14;
+      color: #F1F5F9;
+      overflow-x: hidden;
+    }
+
+    /* Ambient background mesh */
+    .bg-ambient {
+      background-image:
+        radial-gradient(circle at 12% 10%, rgba(6, 182, 212, 0.12) 0%, transparent 40%),
+        radial-gradient(circle at 88% 18%, rgba(16, 185, 129, 0.11) 0%, transparent 42%),
+        radial-gradient(circle at 50% 60%, rgba(30, 58, 95, 0.22) 0%, transparent 55%),
+        radial-gradient(circle at 80% 90%, rgba(6, 182, 212, 0.08) 0%, transparent 40%);
+    }
+
+    /* Glassmorphism panels */
+    .glass-panel {
+      background: rgba(15, 23, 42, 0.62);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      box-shadow: 0 12px 40px -12px rgba(0, 0, 0, 0.55);
+    }
+
+    .glass-card {
+      background: rgba(15, 23, 42, 0.55);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .glass-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(6, 182, 212, 0.42);
+      box-shadow: 0 18px 40px -15px rgba(6, 182, 212, 0.2);
+    }
+
+    /* Google multicolor top border accent */
+    .google-accent-bar {
+      background: linear-gradient(90deg, #4285F4 0%, #EA4335 33%, #FBBC05 66%, #34A853 100%);
+    }
+
+    /* Subtle grid overlay */
+    .tech-grid {
+      background-size: 48px 48px;
+      background-image:
+        linear-gradient(to right, rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+    }
+
+    /* Active nav link state */
+    .nav-link.active {
+      color: #06B6D4;
+    }
+
+    /* Modal animation */
+    .modal-enter {
+      animation: modalFadeIn 0.22s ease-out forwards;
+    }
+
+    @keyframes modalFadeIn {
+      from { opacity: 0; transform: scale(0.96) translateY(8px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+  </style>
+</head>
+<body class="bg-abyss bg-ambient tech-grid font-sans antialiased selection:bg-cyantech/30 selection:text-white">
+
+  <!-- ==================== 1. FIXED NAVIGATION BAR ==================== -->
+  <header class="fixed top-0 inset-x-0 z-40 glass-panel border-b border-slate-700/30">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between" aria-label="Navegación principal">
+      <!-- Brand -->
+      <a href="#inicio" class="flex items-center gap-2.5 group focus:outline-none">
+        <span class="relative flex h-3 w-3">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyantech opacity-70"></span>
+          <span class="relative inline-flex rounded-full h-3 w-3 bg-gradient-to-tr from-emeraldtech to-cyantech"></span>
+        </span>
+        <span class="font-display font-bold text-lg tracking-tight text-cream group-hover:text-cyantech transition-colors">
+          Marco Sánchez
+        </span>
+      </a>
+
+      <!-- Desktop Links -->
+      <ul class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+        <li><a href="#inicio" class="nav-link hover:text-cyantech transition-colors">Inicio</a></li>
+        <li><a href="#sobre-mi" class="nav-link hover:text-cyantech transition-colors">Sobre mí</a></li>
+        <li><a href="#proyectos" class="nav-link hover:text-cyantech transition-colors">Proyectos</a></li>
+        <li><a href="#embajador" class="nav-link hover:text-cyantech transition-colors">Embajador Google</a></li>
+        <li><a href="#certificados" class="nav-link hover:text-cyantech transition-colors">Certificados</a></li>
+        <li><a href="#stack" class="nav-link hover:text-cyantech transition-colors">Stack</a></li>
+        <li>
+          <a href="#contacto" class="px-4 py-2 rounded-xl bg-cyantech/15 border border-cyantech/40 text-cyantech hover:bg-cyantech hover:text-abyss font-semibold transition-all">
+            Contacto
+          </a>
+        </li>
+      </ul>
+
+      <!-- Mobile Menu Toggle -->
+      <button id="mobile-menu-btn" type="button" class="md:hidden p-2.5 rounded-xl text-slate-300 hover:text-cyantech hover:bg-slate-800/60 focus:outline-none" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú de navegación">
+        <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+        <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+    </nav>
+
+    <!-- Mobile Collapsible Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-700/40 bg-midnight/95 backdrop-blur-xl">
+      <ul class="px-4 py-4 space-y-2 text-sm font-medium text-slate-200">
+        <li><a href="#inicio" class="mobile-nav-link block px-4 py-2.5 rounded-xl hover:bg-slate-800/70 hover:text-cyantech">Inicio</a></li>
+        <li><a href="#sobre-mi" class="mobile-nav-link block px-4 py-2.5 rounded-xl hover:bg-slate-800/70 hover:text-cyantech">Sobre mí</a></li>
+        <li><a href="#proyectos" class="mobile-nav-link block px-4 py-2.5 rounded-xl hover:bg-slate-800/70 hover:text-cyantech">Proyectos</a></li>
+        <li><a href="#embajador" class="mobile-nav-link block px-4 py-2.5 rounded-xl hover:bg-slate-800/70 hover:text-cyantech">Embajador Google</a></li>
+        <li><a href="#certificados" class="mobile-nav-link block px-4 py-2.5 rounded-xl hover:bg-slate-800/70 hover:text-cyantech">Certificados</a></li>
+        <li><a href="#stack" class="mobile-nav-link block px-4 py-2.5 rounded-xl hover:bg-slate-800/70 hover:text-cyantech">Stack</a></li>
+        <li><a href="#contacto" class="mobile-nav-link block px-4 py-2.5 rounded-xl bg-cyantech/15 text-cyantech font-semibold">Contacto</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section id="inicio" class="relative pt-28 pb-20 sm:pt-36 sm:pb-28 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-6xl mx-auto">
+        <div class="glass-panel rounded-3xl p-7 sm:p-12 lg:p-14 relative overflow-hidden">
+          <!-- Subtle ambient glow inside hero -->
+          <div class="pointer-events-none absolute -top-24 -right-24 w-72 h-72 rounded-full bg-cyantech/15 blur-3xl"></div>
+          <div class="pointer-events-none absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-emeraldtech/15 blur-3xl"></div>
+
+          <div class="relative z-10 max-w-4xl">
+            <!-- Top Pill Badge -->
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-navytech/60 border border-cyantech/30 text-cyantech font-mono text-xs sm:text-sm font-medium mb-6">
+              <span class="w-2 h-2 rounded-full bg-emeraldtech"></span>
+              <span>Ingeniería Biotecnológica (UPIIG - IPN) • Embajador Estudiantil de Google</span>
+            </div>
+
+            <!-- H1 -->
+            <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-6xl text-cream tracking-tight leading-[1.12] mb-6">
+              Marco Antonio Sánchez <span class="text-slate-500 font-light">|</span>
+              <span class="bg-gradient-to-r from-emeraldtech via-cyantech to-sky-400 bg-clip-text text-transparent">
+                Ingeniería Biotecnológica, Bioprocesos e IA Aplicada
+              </span>
+            </h1>
+
+            <!-- Summary -->
+            <p class="text-slate-300 text-base sm:text-lg lg:text-xl leading-relaxed max-w-3xl mb-9">
+              Estudiante de <strong class="text-cream font-semibold">Ingeniería Biotecnológica</strong> enfocado en conectar la ciencia de laboratorio (cultivo de tejidos vegetales y diseño de bioprocesos) con la <strong class="text-cream font-semibold">automatización en Python</strong>, la Inteligencia Artificial aplicada y la divulgación científica STEM.
+            </p>
+
+            <!-- Action & Social Buttons -->
+            <div class="flex flex-wrap items-center gap-3 sm:gap-4">
+              <a href="#proyectos" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-emeraldtech to-cyantech text-abyss font-bold text-sm sm:text-base shadow-lg shadow-cyantech/20 hover:brightness-110 transition-all">
+                <span>Ver Proyectos</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+                </svg>
+              </a>
+
+              <a href="https://www.linkedin.com/in/marco-antonio-sánchez-lópez-0bb21a364" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-5 py-3.5 rounded-2xl glass-panel border border-slate-600/40 hover:border-cyantech/60 text-cream hover:text-cyantech font-semibold text-sm sm:text-base transition-all">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+
+              <a href="https://github.com/Kytos98" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-5 py-3.5 rounded-2xl glass-panel border border-slate-600/40 hover:border-cyantech/60 text-cream hover:text-cyantech font-semibold text-sm sm:text-base transition-all">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+                </svg>
+                <span>GitHub</span>
+              </a>
+
+              <a href="https://www.instagram.com/kytos_98/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-5 py-3.5 rounded-2xl glass-panel border border-slate-600/40 hover:border-emeraldtech/60 text-cream hover:text-emeraldtech font-semibold text-sm sm:text-base transition-all">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+                </svg>
+                <span>Instagram</span>
+              </a>
+
+              <a href="mailto:marcosanchez630@gmail.com" class="inline-flex items-center gap-2.5 px-5 py-3.5 rounded-2xl glass-panel border border-slate-600/40 hover:border-emeraldtech/60 text-cream hover:text-emeraldtech font-semibold text-sm sm:text-base transition-all">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                </svg>
+                <span>Correo</span>
+              </a>
+
+              <button type="button" onclick="copyEmail()" class="inline-flex items-center gap-2 px-4 py-3.5 rounded-2xl bg-emeraldtech/10 border border-emeraldtech/35 hover:bg-emeraldtech hover:text-abyss text-emeraldtech font-semibold text-sm sm:text-base transition-all" aria-label="Copiar correo electrónico marcosanchez630@gmail.com">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2"/>
+                </svg>
+                <span>Copiar correo</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. SOBRE MÍ ==================== -->
+    <section id="sobre-mi" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-6xl mx-auto">
+        <div class="mb-10">
+          <p class="font-mono text-xs sm:text-sm uppercase tracking-widest text-emeraldtech font-semibold mb-2">Perfil Híbrido</p>
+          <h2 class="font-display font-bold text-2xl sm:text-4xl text-cream leading-tight">
+            De la poyata del laboratorio al código: innovación en biotecnología
+          </h2>
+        </div>
+
+        <div class="glass-panel rounded-3xl p-7 sm:p-10">
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-8">
+            Mi formación en <strong class="text-cream">Ingeniería Biotecnológica</strong> en la UPIIG-IPN (León, Guanajuato) me ha permitido combinar el rigor experimental del laboratorio húmedo —cultivo de células vegetales <em>in vitro</em>, biocinética y diseño de bioprocesos industriales— con el poder de la programación en <strong class="text-cream">Python</strong> y la <strong class="text-cream">Inteligencia Artificial aplicada</strong>. Diseño herramientas digitales que eliminan cuellos de botella en cálculos de ingeniería, mientras impulso a la comunidad estudiantil STEM mediante talleres, contenido técnico y divulgación científica.
+          </p>
+
+          <!-- 3 Highlight Stats -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6">
+            <div class="rounded-2xl bg-midnight/80 border border-slate-700/50 p-5">
+              <p class="font-mono text-xs text-cyantech uppercase tracking-wider mb-1.5">Liderazgo Google</p>
+              <p class="font-display font-bold text-lg text-cream">Primera Gen. México 2026</p>
+              <p class="text-sm text-slate-400 mt-1">Embajador Estudiantil de Google en UPIIG-IPN</p>
+            </div>
+
+            <div class="rounded-2xl bg-midnight/80 border border-slate-700/50 p-5">
+              <p class="font-mono text-xs text-emeraldtech uppercase tracking-wider mb-1.5">Automatización</p>
+              <p class="font-display font-bold text-lg text-cream">Python + IA Aplicada</p>
+              <p class="text-sm text-slate-400 mt-1">Apps en Streamlit y agentes para bioprocesos</p>
+            </div>
+
+            <div class="rounded-2xl bg-midnight/80 border border-slate-700/50 p-5">
+              <p class="font-mono text-xs text-sky-400 uppercase tracking-wider mb-1.5">Divulgación STEM</p>
+              <p class="font-display font-bold text-lg text-cream">Fundador de Bio-ADNova</p>
+              <p class="text-sm text-slate-400 mt-1">Traduciendo ciencia compleja a formatos visuales</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. PROYECTOS DESTACADOS ==================== -->
+    <section id="proyectos" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-6xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <p class="font-mono text-xs sm:text-sm uppercase tracking-widest text-cyantech font-semibold mb-2">Portafolio Técnico</p>
+            <h2 class="font-display font-bold text-2xl sm:text-4xl text-cream leading-tight">
+              Proyectos de Ingeniería, Investigación y Automatización
+            </h2>
+          </div>
+
+          <!-- Project Category Filters -->
+          <div id="project-filters" class="flex flex-wrap gap-2" role="group" aria-label="Filtrar proyectos por categoría">
+            <button type="button" data-filter="todos" class="project-filter-btn px-4 py-2 rounded-xl font-mono text-xs sm:text-sm font-semibold transition-all bg-cyantech text-abyss">
+              Todos
+            </button>
+            <button type="button" data-filter="codigo-ia" class="project-filter-btn px-4 py-2 rounded-xl font-mono text-xs sm:text-sm font-medium transition-all glass-panel text-slate-300 hover:text-cyantech">
+              IA y Código
+            </button>
+            <button type="button" data-filter="bioprocesos-lab" class="project-filter-btn px-4 py-2 rounded-xl font-mono text-xs sm:text-sm font-medium transition-all glass-panel text-slate-300 hover:text-cyantech">
+              Bioprocesos y Lab
+            </button>
+            <button type="button" data-filter="divulgacion" class="project-filter-btn px-4 py-2 rounded-xl font-mono text-xs sm:text-sm font-medium transition-all glass-panel text-slate-300 hover:text-cyantech">
+              Divulgación
+            </button>
+          </div>
+        </div>
+
+        <!-- Dynamic Projects Grid -->
+        <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. EMBAJADOR ESTUDIANTIL DE GOOGLE ==================== -->
+    <section id="embajador" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-6xl mx-auto">
+        <div class="mb-10">
+          <p class="font-mono text-xs sm:text-sm uppercase tracking-widest text-gblue font-semibold mb-2">Comunidad &amp; Impacto</p>
+          <h2 class="font-display font-bold text-2xl sm:text-4xl text-cream leading-tight">
+            Liderazgo Tecnológico: Embajador Estudiantil de Google
+          </h2>
+        </div>
+
+        <div class="glass-panel rounded-3xl overflow-hidden relative">
+          <!-- Multicolor Google Top Bar -->
+          <div class="h-1.5 w-full google-accent-bar"></div>
+
+          <div class="p-7 sm:p-10 lg:p-12">
+            <div class="max-w-4xl mb-10">
+              <span class="inline-block px-3.5 py-1 rounded-full bg-gblue/15 border border-gblue/40 text-gblue font-mono text-xs font-semibold mb-4">
+                Primera Generación México 2026
+              </span>
+              <p class="text-slate-200 text-base sm:text-lg leading-relaxed">
+                <strong class="text-white">Embajador Estudiantil de Google (Primera Generación México 2026).</strong> Lidero la adopción práctica de Inteligencia Artificial en el campus UPIIG del IPN mediante talleres presenciales, sesiones de estudio y contenido educativo semanal (<em>"Tip Gemini Semanal"</em>) sobre productividad e ingeniería con <strong class="text-white">Google Gemini</strong>.
+              </p>
+            </div>
+
+            <!-- 3 Official Achievement Badges -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+              <!-- Badge 1: Experto de Comunidad (Green #34A853) -->
+              <article class="rounded-2xl bg-midnight/80 border border-ggreen/30 hover:border-ggreen/70 p-6 flex flex-col items-center text-center transition-all hover:-translate-y-1">
+                <svg class="w-24 h-24 mb-4 drop-shadow-lg" viewBox="0 0 120 130" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Insignia Experto de Comunidad">
+                  <path d="M60 8L108 26V64C108 94 87 115 60 124C33 115 12 94 12 64V26L60 8Z" fill="#0F172A" stroke="#34A853" stroke-width="5"/>
+                  <circle cx="60" cy="48" r="18" fill="#1E293B"/>
+                  <path d="M60 36C63.3 36 66.2 37.3 68.3 39.4L64.8 42.9C63.6 41.7 61.9 41 60 41C55.6 41 52 44.6 52 49C52 53.4 55.6 57 60 57C63.9 57 66.8 54.6 67.5 51.3H60V46.7H72.6C72.8 47.6 72.9 48.5 72.9 49.5C72.9 56.9 67.6 62 60 62C52.8 62 47 56.2 47 49C47 41.8 52.8 36 60 36Z" fill="#4285F4"/>
+                  <path d="M51 39.8C53.4 37.4 56.5 36 60 36C63.3 36 66.2 37.3 68.3 39.4L64.8 42.9C63.6 41.7 61.9 41 60 41C57.6 41 55.4 42.1 54 43.8L51 39.8Z" fill="#EA4335"/>
+                  <path d="M47 49C47 45.4 48.5 42.1 51 39.8L54 43.8C52.7 45.2 52 47 52 49C52 51 52.7 52.8 54 54.2L50.8 58C48.4 55.7 47 52.5 47 49Z" fill="#FBBC05"/>
+                  <path d="M60 62C56.4 62 53.2 60.5 50.8 58L54 54.2C55.4 55.9 57.6 57 60 57C63.9 57 66.8 54.6 67.5 51.3L71.6 54.4C69.3 59 65.1 62 60 62Z" fill="#34A853"/>
+                  <rect x="14" y="78" width="92" height="24" rx="6" fill="#34A853"/>
+                  <text x="60" y="94" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="10.5" font-weight="800" letter-spacing="0.5">EXPERTO</text>
+                </svg>
+                <h3 class="font-display font-bold text-lg text-cream mb-1">Experto de Comunidad</h3>
+                <p class="text-xs font-mono text-ggreen mb-2">Estudiantes Embajadores de Google</p>
+                <p class="text-sm text-slate-400">Liderazgo activo en talleres presenciales, mentorías y creación de comunidad tecnológica en campus.</p>
+              </article>
+
+              <!-- Badge 2: Explorador (Blue #4285F4) -->
+              <article class="rounded-2xl bg-midnight/80 border border-gblue/30 hover:border-gblue/70 p-6 flex flex-col items-center text-center transition-all hover:-translate-y-1">
+                <svg class="w-24 h-24 mb-4 drop-shadow-lg" viewBox="0 0 120 130" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Insignia Explorador">
+                  <path d="M60 8L108 26V64C108 94 87 115 60 124C33 115 12 94 12 64V26L60 8Z" fill="#0F172A" stroke="#4285F4" stroke-width="5"/>
+                  <circle cx="60" cy="48" r="18" fill="#1E293B"/>
+                  <path d="M60 36C63.3 36 66.2 37.3 68.3 39.4L64.8 42.9C63.6 41.7 61.9 41 60 41C55.6 41 52 44.6 52 49C52 53.4 55.6 57 60 57C63.9 57 66.8 54.6 67.5 51.3H60V46.7H72.6C72.8 47.6 72.9 48.5 72.9 49.5C72.9 56.9 67.6 62 60 62C52.8 62 47 56.2 47 49C47 41.8 52.8 36 60 36Z" fill="#4285F4"/>
+                  <path d="M51 39.8C53.4 37.4 56.5 36 60 36C63.3 36 66.2 37.3 68.3 39.4L64.8 42.9C63.6 41.7 61.9 41 60 41C57.6 41 55.4 42.1 54 43.8L51 39.8Z" fill="#EA4335"/>
+                  <path d="M47 49C47 45.4 48.5 42.1 51 39.8L54 43.8C52.7 45.2 52 47 52 49C52 51 52.7 52.8 54 54.2L50.8 58C48.4 55.7 47 52.5 47 49Z" fill="#FBBC05"/>
+                  <path d="M60 62C56.4 62 53.2 60.5 50.8 58L54 54.2C55.4 55.9 57.6 57 60 57C63.9 57 66.8 54.6 67.5 51.3L71.6 54.4C69.3 59 65.1 62 60 62Z" fill="#34A853"/>
+                  <rect x="14" y="78" width="92" height="24" rx="6" fill="#4285F4"/>
+                  <text x="60" y="94" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="800" letter-spacing="0.4">EXPLORADOR</text>
+                </svg>
+                <h3 class="font-display font-bold text-lg text-cream mb-1">Explorador</h3>
+                <p class="text-xs font-mono text-gblue mb-2">Estudiantes Embajadores de Google</p>
+                <p class="text-sm text-slate-400">Dominio práctico de Google Gemini, ingeniería de prompts, Canvas y herramientas de estudio con IA.</p>
+              </article>
+
+              <!-- Badge 3: Catalizador (Red #EA4335) -->
+              <article class="rounded-2xl bg-midnight/80 border border-gred/30 hover:border-gred/70 p-6 flex flex-col items-center text-center transition-all hover:-translate-y-1">
+                <svg class="w-24 h-24 mb-4 drop-shadow-lg" viewBox="0 0 120 130" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Insignia Catalizador">
+                  <path d="M60 8L108 26V64C108 94 87 115 60 124C33 115 12 94 12 64V26L60 8Z" fill="#0F172A" stroke="#EA4335" stroke-width="5"/>
+                  <circle cx="60" cy="48" r="18" fill="#1E293B"/>
+                  <path d="M60 36C63.3 36 66.2 37.3 68.3 39.4L64.8 42.9C63.6 41.7 61.9 41 60 41C55.6 41 52 44.6 52 49C52 53.4 55.6 57 60 57C63.9 57 66.8 54.6 67.5 51.3H60V46.7H72.6C72.8 47.6 72.9 48.5 72.9 49.5C72.9 56.9 67.6 62 60 62C52.8 62 47 56.2 47 49C47 41.8 52.8 36 60 36Z" fill="#4285F4"/>
+                  <path d="M51 39.8C53.4 37.4 56.5 36 60 36C63.3 36 66.2 37.3 68.3 39.4L64.8 42.9C63.6 41.7 61.9 41 60 41C57.6 41 55.4 42.1 54 43.8L51 39.8Z" fill="#EA4335"/>
+                  <path d="M47 49C47 45.4 48.5 42.1 51 39.8L54 43.8C52.7 45.2 52 47 52 49C52 51 52.7 52.8 54 54.2L50.8 58C48.4 55.7 47 52.5 47 49Z" fill="#FBBC05"/>
+                  <path d="M60 62C56.4 62 53.2 60.5 50.8 58L54 54.2C55.4 55.9 57.6 57 60 57C63.9 57 66.8 54.6 67.5 51.3L71.6 54.4C69.3 59 65.1 62 60 62Z" fill="#34A853"/>
+                  <rect x="14" y="78" width="92" height="24" rx="6" fill="#EA4335"/>
+                  <text x="60" y="94" text-anchor="middle" fill="#FFFFFF" font-family="Plus Jakarta Sans, sans-serif" font-size="9.5" font-weight="800" letter-spacing="0.4">CATALIZADOR</text>
+                </svg>
+                <h3 class="font-display font-bold text-lg text-cream mb-1">Catalizador</h3>
+                <p class="text-xs font-mono text-gred mb-2">Estudiantes Embajadores de Google</p>
+                <p class="text-sm text-slate-400">Impulsor de iniciativas de alto impacto que aceleran la adopción de IA entre estudiantes de ingeniería.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. CERTIFICACIONES ==================== -->
+    <section id="certificados" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-6xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <p class="font-mono text-xs sm:text-sm uppercase tracking-widest text-emeraldtech font-semibold mb-2">Formación Continua</p>
+            <h2 class="font-display font-bold text-2xl sm:text-4xl text-cream leading-tight">
+              Insignias y Certificaciones en Inteligencia Artificial
+            </h2>
+          </div>
+
+          <!-- Certificate Category Filters -->
+          <div id="cert-filters" class="flex flex-wrap gap-2" role="group" aria-label="Filtrar certificados por categoría">
+            <button type="button" data-filter="todos" class="cert-filter-btn px-4 py-2 rounded-xl font-mono text-xs sm:text-sm font-semibold transition-all bg-emeraldtech text-abyss">
+              Todos
+            </button>
+            <button type="button" data-filter="tecnico-gemini" class="cert-filter-btn px-4 py-2 rounded-xl font-mono text-xs sm:text-sm font-medium transition-all glass-panel text-slate-300 hover:text-emeraldtech">
+              Técnico Gemini
+            </button>
+            <button type="button" data-filter="liderazgo-carrera" class="cert-filter-btn px-4 py-2 rounded-xl font-mono text-xs sm:text-sm font-medium transition-all glass-panel text-slate-300 hover:text-emeraldtech">
+              Liderazgo y Carrera
+            </button>
+          </div>
+        </div>
+
+        <!-- Dynamic Certificates Grid -->
+        <div id="certs-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. STACK TÉCNICO Y DE LABORATORIO ==================== -->
+    <section id="stack" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-6xl mx-auto">
+        <div class="mb-10">
+          <p class="font-mono text-xs sm:text-sm uppercase tracking-widest text-cyantech font-semibold mb-2">Habilidades Clave</p>
+          <h2 class="font-display font-bold text-2xl sm:text-4xl text-cream leading-tight">
+            Stack Técnico y Herramientas
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <!-- Column 1: Biotecnología y Laboratorio -->
+          <div class="glass-panel rounded-3xl p-7">
+            <div class="w-11 h-11 rounded-2xl bg-emeraldtech/15 border border-emeraldtech/30 flex items-center justify-center text-emeraldtech mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-cream mb-4">Biotecnología y Laboratorio</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-xl bg-midnight/90 border border-emeraldtech/25 text-slate-200 text-xs sm:text-sm font-medium">Cultivo de tejidos vegetales in vitro</span>
+              <span class="px-3 py-1.5 rounded-xl bg-midnight/90 border border-emeraldtech/25 text-slate-200 text-xs sm:text-sm font-medium">Cromatografía en capa fina (TLC)</span>
+              <span class="px-3 py-1.5 rounded-xl bg-midnight/90 border border-emeraldtech/25 text-slate-200 text-xs sm:text-sm font-medium">Biocinética</span>
+              <span class="px-3 py-1.5 rounded-xl bg-midnight/90 border border-emeraldtech/25 text-slate-200 text-xs sm:text-sm font-medium">Diseño de bioprocesos</span>
+              <span class="px-3 py-1.5 rounded-xl bg-midnight/90 border border-emeraldtech/25 text-slate-200 text-xs sm:text-sm font-medium">Perfiles fitoquímicos</span>
+            </div>
+          </div>
+
+          <!-- Column 2: Ingeniería y Software -->
+          <div class="glass-panel rounded-3xl p-7">
+            <div class="w-11 h-11 rounded-2xl bg-sky-500/15 border border-sky-500/30 flex items-center justify-center text-sky-400 mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-cream mb-4">Ingeniería y Software</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-xl bg-midnight/90 border border-sky-500/25 text-slate-200 text-xs sm:text-sm font-medium">AutoCAD</span>
+              <span class="px-3 py-1.5 rounded-xl bg-midnight/90 border border-sky-500/25 text-slate-200 text-xs sm:text-sm font-medium">Minitab</span>
+              <span class="px-3 py-1.5 rounded-xl bg-midnight/90 border border-sky-500/25 text-slate-200 text-xs sm:text-sm font-medium">Diagramas P&amp;ID</span>
+              <span class="px-3 py-1.5 rounded-xl bg-midnight/90 border border-sky-500/25 text-slate-200 text-xs sm:text-sm font-medium">Balances de materia y energía</span>
+              <span class="px-3 py-1.5 rounded-xl bg-midnight/90 border border-sky-500/25 text-slate-200 text-xs sm:text-sm font-medium">PLC / SCADA</span>
+            </div>
+          </div>
+
+          <!-- Column 3: Código e IA -->
+          <div class="glass-panel rounded-3xl p-7">
+            <div class="w-11 h-11 rounded-2xl bg-cyantech/15 border border-cyantech/30 flex items-center justify-center text-cyantech mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-cream mb-4">Código e IA</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-xl bg-midnight/90 border border-cyantech/25 text-slate-200 text-xs sm:text-sm font-medium">Python</span>
+              <span class="px-3 py-1.5 rounded-xl bg-midnight/90 border border-cyantech/25 text-slate-200 text-xs sm:text-sm font-medium">Streamlit</span>
+              <span class="px-3 py-1.5 rounded-xl bg-midnight/90 border border-cyantech/25 text-slate-200 text-xs sm:text-sm font-medium">Pandas</span>
+              <span class="px-3 py-1.5 rounded-xl bg-midnight/90 border border-cyantech/25 text-slate-200 text-xs sm:text-sm font-medium">SymPy</span>
+              <span class="px-3 py-1.5 rounded-xl bg-midnight/90 border border-cyantech/25 text-slate-200 text-xs sm:text-sm font-medium">CoolProp</span>
+              <span class="px-3 py-1.5 rounded-xl bg-midnight/90 border border-cyantech/25 text-slate-200 text-xs sm:text-sm font-medium">LangChain</span>
+              <span class="px-3 py-1.5 rounded-xl bg-midnight/90 border border-cyantech/25 text-slate-200 text-xs sm:text-sm font-medium">HTML5 / Tailwind CSS</span>
+              <span class="px-3 py-1.5 rounded-xl bg-midnight/90 border border-cyantech/25 text-slate-200 text-xs sm:text-sm font-medium">Google Gemini</span>
+              <span class="px-3 py-1.5 rounded-xl bg-midnight/90 border border-cyantech/25 text-slate-200 text-xs sm:text-sm font-medium">NotebookLM</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. CONTACTO ==================== -->
+    <section id="contacto" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-4xl mx-auto">
+        <div class="glass-panel rounded-3xl p-8 sm:p-12 text-center relative overflow-hidden">
+          <div class="pointer-events-none absolute -top-20 left-1/2 -translate-x-1/2 w-80 h-40 rounded-full bg-cyantech/15 blur-3xl"></div>
+
+          <div class="relative z-10">
+            <p class="font-mono text-xs sm:text-sm uppercase tracking-widest text-emeraldtech font-semibold mb-3">Colaboraciones &amp; Oportunidades</p>
+            <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-cream mb-4">
+              ¿Construimos algo juntos? Contacto
+            </h2>
+            <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto mb-8">
+              Abierto a proyectos de biotecnología, automatización con Python e IA, talleres estudiantiles y colaboraciones en divulgación científica.
+            </p>
+
+            <div class="flex flex-wrap justify-center gap-3.5 sm:gap-4">
+              <a href="https://www.linkedin.com/in/marco-antonio-sánchez-lópez-0bb21a364" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl bg-cyantech/15 border border-cyantech/40 text-cyantech hover:bg-cyantech hover:text-abyss font-bold text-sm sm:text-base transition-all">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                LinkedIn
+              </a>
+
+              <a href="https://github.com/Kytos98" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl glass-panel border border-slate-600/50 hover:border-cream/60 text-cream font-bold text-sm sm:text-base transition-all">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                GitHub
+              </a>
+
+              <a href="https://www.instagram.com/kytos_98/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl glass-panel border border-slate-600/50 hover:border-emeraldtech/60 text-cream hover:text-emeraldtech font-bold text-sm sm:text-base transition-all">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+                Instagram
+              </a>
+
+              <a href="mailto:marcosanchez630@gmail.com" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl glass-panel border border-emeraldtech/40 hover:border-emeraldtech text-emeraldtech font-bold text-sm sm:text-base transition-all">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                Enviar Correo
+              </a>
+
+              <button type="button" onclick="copyEmail()" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl bg-emeraldtech text-abyss font-bold text-sm sm:text-base hover:brightness-110 transition-all shadow-lg shadow-emeraldtech/20">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+                Copiar correo
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="border-t border-slate-800/80 py-8 px-4 sm:px-6 lg:px-8 text-center">
+    <p class="text-slate-400 text-sm font-mono">
+      © 2026 Marco Antonio Sánchez López • Ingeniería Biotecnológica (UPIIG - IPN)
+    </p>
+  </footer>
+
+  <!-- ==================== DETAIL MODAL ==================== -->
+  <div id="detail-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-abyss/80 backdrop-blur-md" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div id="modal-box" class="glass-panel rounded-3xl max-w-2xl w-full p-6 sm:p-8 border border-cyantech/30 relative max-h-[90vh] overflow-y-auto modal-enter">
+      <button id="modal-close-btn" type="button" class="absolute top-5 right-5 p-2 rounded-xl text-slate-400 hover:text-white hover:bg-slate-800/80 transition-colors" aria-label="Cerrar ventana modal">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+
+      <span id="modal-badge" class="inline-block px-3 py-1 rounded-lg bg-cyantech/15 border border-cyantech/35 text-cyantech font-mono text-xs font-semibold mb-3"></span>
+      <h3 id="modal-title" class="font-display font-bold text-xl sm:text-2xl text-cream pr-10 mb-1.5"></h3>
+      <p id="modal-meta" class="font-mono text-xs text-slate-400 mb-5"></p>
+
+      <div id="modal-body" class="text-slate-300 text-sm sm:text-base leading-relaxed space-y-4"></div>
+
+      <div id="modal-tags" class="flex flex-wrap gap-2 mt-6 pt-5 border-t border-slate-700/50"></div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 translate-y-20 opacity-0 pointer-events-none transition-all duration-300">
+    <div class="glass-panel border border-emeraldtech/50 rounded-2xl px-5 py-3.5 flex items-center gap-3 shadow-xl">
+      <span class="w-2.5 h-2.5 rounded-full bg-emeraldtech"></span>
+      <span class="text-sm font-medium text-cream">Correo copiado: <strong class="font-mono text-emeraldtech">marcosanchez630@gmail.com</strong></span>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    // ---------- DATA: PROJECTS ----------
+    const PROJECTS = [
+      {
+        id: 'biocinetica-ia',
+        title: 'Automatización de Bioprocesos y Biocinética (Python + Streamlit)',
+        category: 'codigo-ia',
+        categoryLabel: 'IA y Código',
+        summary: 'Desarrollo de aplicaciones web interactivas para eliminar cálculos manuales repetitivos en ingeniería. Incluye seguimiento de cinéticas de biomasa y un agente de IA para balances.',
+        details: 'Desarrollo de aplicaciones web interactivas para eliminar cálculos manuales repetitivos en ingeniería biotecnológica. Incluye una herramienta de seguimiento de cinéticas de crecimiento de biomasa en cultivos en suspensión y un agente de IA para balances de materia y energía construido con Python, SymPy, CoolProp, LangChain y Streamlit.',
+        highlights: [
+          'Modelado interactivo de curvas de crecimiento celular y parámetros biocinéticos.',
+          'Resolución simbólica de balances de materia y energía con SymPy y CoolProp.',
+          'Integración de agentes conversacionales con LangChain y Google Gemini.'
+        ],
+        tags: ['Python', 'Streamlit', 'SymPy', 'CoolProp', 'LangChain', 'Pandas'],
+        link: 'https://github.com/Kytos98',
+        linkLabel: 'Ver en GitHub'
+      },
+      {
+        id: 'ectolab',
+        title: 'EctoLab — Diseño de Planta Industrial de Ectoína',
+        category: 'bioprocesos-lab',
+        categoryLabel: 'Bioprocesos y Lab',
+        summary: 'Proyecto integral de ingeniería de bioprocesos para la producción industrial de ectoína con diagramas P&ID, integración PLC/SCADA y evaluación económica.',
+        details: 'Proyecto integral de ingeniería de bioprocesos para la producción industrial de ectoína. Abarca dimensionamiento de equipos, diagramas de tuberías e instrumentación (P&ID) con integración PLC/SCADA en AutoCAD, servicios auxiliares y evaluación económica.',
+        highlights: [
+          'Diseño de diagramas P&ID y arquitectura de control PLC/SCADA en AutoCAD.',
+          'Dimensionamiento de biorreactores, tren de purificación y servicios auxiliares.',
+          'Evaluación técnico-económica y análisis de viabilidad industrial.'
+        ],
+        tags: ['AutoCAD', 'P&ID', 'PLC/SCADA', 'Diseño de Bioprocesos', 'Evaluación Económica']
+      },
+      {
+        id: 'cultivo-in-vitro',
+        title: 'Investigación en Cultivo de Células Vegetales in vitro',
+        category: 'bioprocesos-lab',
+        categoryLabel: 'Bioprocesos y Lab',
+        summary: 'Investigación de tesis enfocada en cultivos en suspensión de células vegetales indiferenciadas, modelado biocinético y caracterización fitoquímica por TLC y UV.',
+        details: 'Investigación de tesis enfocada en el cultivo en suspensión de células vegetales indiferenciadas, modelado de cinéticas de crecimiento de biomasa fresca y caracterización de perfiles fitoquímicos mediante cromatografía en capa fina (TLC) y detección UV.',
+        highlights: [
+          'Establecimiento y monitoreo de cinéticas de crecimiento de biomasa fresca.',
+          'Caracterización de perfiles fitoquímicos por cromatografía en capa fina (TLC) y luz UV.',
+          'Análisis estadístico y modelado de datos experimentales con Minitab.'
+        ],
+        tags: ['Cultivo in vitro', 'TLC', 'Detección UV', 'Biocinética', 'Minitab']
+      },
+      {
+        id: 'bio-adnova',
+        title: 'Bio-ADNova — Revista Digital de Divulgación Científica',
+        category: 'divulgacion',
+        categoryLabel: 'Divulgación',
+        summary: 'Fundador y director editorial de una iniciativa digital que traduce avances de biotecnología y ciencia compleja a formatos visuales accesibles para jóvenes STEM.',
+        details: 'Fundador y director editorial de una iniciativa digital enfocada en traducir avances de biotecnología y ciencia compleja a formatos visuales accesibles para estudiantes y jóvenes entusiastas de las áreas STEM.',
+        highlights: [
+          'Dirección editorial, curación científica y coordinación de contenidos visuales.',
+          'Traducción de artículos técnicos a narrativas accesibles para comunidad universitaria.',
+          'Difusión digital activa en redes sociales y comunidad STEM.'
+        ],
+        tags: ['Divulgación Científica', 'Diseño Editorial', 'STEM', 'Contenido Digital'],
+        link: 'https://www.instagram.com/kytos_98/',
+        linkLabel: 'Ver en Instagram'
+      }
+    ];
+
+    // ---------- DATA: CERTIFICATES ----------
+    const CERTIFICATES = [
+      {
+        id: 'cert-branding',
+        title: 'Masterclass de Branding Profesional',
+        category: 'liderazgo-carrera',
+        categoryLabel: 'Liderazgo y Carrera',
+        date: '4 de diciembre de 2026',
+        duration: '1 hora',
+        issuer: 'Programa Estudiantes Embajadores de Google 2026 — Amplifica / Google for Education Partner',
+        description: 'Creación de contenido, metodología Ikigai y posicionamiento profesional para líderes universitarios en inteligencia artificial utilizando Google Gemini.'
+      },
+      {
+        id: 'cert-armand',
+        title: 'Conversación con Googler: Armand Cuevas',
+        category: 'liderazgo-carrera',
+        categoryLabel: 'Liderazgo y Carrera',
+        date: '13 de noviembre de 2026',
+        duration: '45 min',
+        issuer: 'Programa Estudiantes Embajadores de Google 2026 — Amplifica / Google for Education Partner',
+        description: 'Carreras y desarrollo profesional en la era de la IA para líderes universitarios en México.'
+      },
+      {
+        id: 'cert-ernesto',
+        title: 'Conversación con Googler: Ernesto Gutiérrez',
+        category: 'liderazgo-carrera',
+        categoryLabel: 'Liderazgo y Carrera',
+        date: '22 de septiembre de 2026',
+        duration: '45 min',
+        issuer: 'Programa Estudiantes Embajadores de Google 2026 — Amplifica / Google for Education Partner',
+        description: 'Carreras y desarrollo profesional en la era de la IA para líderes universitarios en México.'
+      },
+      {
+        id: 'cert-gemini3',
+        title: 'Sesión de Google Gemini 3',
+        category: 'tecnico-gemini',
+        categoryLabel: 'Técnico Gemini',
+        date: '10 de septiembre de 2026',
+        duration: '30 min',
+        issuer: 'Programa Estudiantes Embajadores de Google 2026 — Amplifica / Google for Education Partner',
+        description: 'Prácticas aplicadas de Google Gemini en la rutina académica y universitaria para líderes en inteligencia artificial.'
+      },
+      {
+        id: 'cert-canvas',
+        title: 'Sesión de Google Gemini: Canvas con base de datos',
+        category: 'tecnico-gemini',
+        categoryLabel: 'Técnico Gemini',
+        date: '4 de septiembre de 2026',
+        duration: '30 min',
+        issuer: 'Programa Estudiantes Embajadores de Google 2026 — Amplifica / Google for Education Partner',
+        description: 'Prácticas aplicadas a Gemini Canvas con bases de datos para prototipado y productividad universitaria.'
+      },
+      {
+        id: 'cert-notebook',
+        title: 'Sesión Gemini: Study Notebook',
+        category: 'tecnico-gemini',
+        categoryLabel: 'Técnico Gemini',
+        date: '28 de agosto de 2026',
+        duration: '30 min',
+        issuer: 'Programa Estudiantes Embajadores de Google 2026 — Amplifica / Google for Education Partner',
+        description: 'Prácticas aplicadas a la herramienta Study Notebook de Google Gemini para síntesis y estudio universitario.'
+      },
+      {
+        id: 'cert-bienvenida',
+        title: 'Encuentro de Bienvenida — Embajadores de Google 2026',
+        category: 'liderazgo-carrera',
+        categoryLabel: 'Liderazgo y Carrera',
+        date: '21 de agosto de 2026',
+        duration: '1 hora',
+        issuer: 'Programa Estudiantes Embajadores de Google 2026 — Amplifica / Google for Education Partner',
+        description: 'Apertura oficial del programa para líderes universitarios en inteligencia artificial en México.'
+      }
+    ];
+
+    // ---------- RENDER PROJECTS ----------
+    const projectsGrid = document.getElementById('projects-grid');
+
+    function renderProjects(filter = 'todos') {
+      const items = filter === 'todos' ? PROJECTS : PROJECTS.filter(p => p.category === filter);
+      projectsGrid.innerHTML = items.map(p => `
+        <article onclick="openProjectModal('${p.id}')" class="glass-card rounded-3xl p-6 sm:p-7 cursor-pointer flex flex-col justify-between group" tabindex="0" role="button" aria-label="Ver detalles del proyecto ${p.title}">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-lg bg-cyantech/15 border border-cyantech/30 text-cyantech font-mono text-xs font-semibold">
+                ${p.categoryLabel}
+              </span>
+              <span class="text-xs font-mono text-slate-400 group-hover:text-cyantech transition-colors flex items-center gap-1">
+                Ver detalles
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+              </span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-cream group-hover:text-cyantech transition-colors mb-3">
+              ${p.title}
+            </h3>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-5">
+              ${p.summary}
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-4 border-t border-slate-700/40">
+            ${p.tags.slice(0, 4).map(tag => `
+              <span class="px-2.5 py-1 rounded-lg bg-midnight/90 border border-slate-700/60 text-slate-300 font-mono text-xs">${tag}</span>
+            `).join('')}
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // ---------- RENDER CERTIFICATES ----------
+    const certsGrid = document.getElementById('certs-grid');
+
+    function renderCertificates(filter = 'todos') {
+      const items = filter === 'todos' ? CERTIFICATES : CERTIFICATES.filter(c => c.category === filter);
+      certsGrid.innerHTML = items.map(c => `
+        <article onclick="openCertModal('${c.id}')" class="glass-card rounded-2xl p-6 cursor-pointer flex flex-col justify-between group" tabindex="0" role="button" aria-label="Ver detalles del certificado ${c.title}">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-lg bg-emeraldtech/15 border border-emeraldtech/30 text-emeraldtech font-mono text-xs font-semibold">
+                ${c.categoryLabel}
+              </span>
+              <span class="font-mono text-xs text-slate-400">${c.duration}</span>
+            </div>
+            <h3 class="font-display font-bold text-base sm:text-lg text-cream group-hover:text-emeraldtech transition-colors mb-2">
+              ${c.title}
+            </h3>
+            <p class="text-slate-400 text-xs sm:text-sm leading-relaxed mb-4">
+              ${c.description}
+            </p>
+          </div>
+          <div class="flex items-center justify-between pt-3 border-t border-slate-700/40 text-xs font-mono text-slate-400">
+            <span>${c.date}</span>
+            <span class="text-emeraldtech group-hover:underline">Detalles →</span>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // ---------- FILTER BUTTONS ----------
+    document.querySelectorAll('.project-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.project-filter-btn').forEach(b => {
+          b.className = 'project-filter-btn px-4 py-2 rounded-xl font-mono text-xs sm:text-sm font-medium transition-all glass-panel text-slate-300 hover:text-cyantech';
+        });
+        btn.className = 'project-filter-btn px-4 py-2 rounded-xl font-mono text-xs sm:text-sm font-semibold transition-all bg-cyantech text-abyss';
+        renderProjects(btn.dataset.filter);
+      });
+    });
+
+    document.querySelectorAll('.cert-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.cert-filter-btn').forEach(b => {
+          b.className = 'cert-filter-btn px-4 py-2 rounded-xl font-mono text-xs sm:text-sm font-medium transition-all glass-panel text-slate-300 hover:text-emeraldtech';
+        });
+        btn.className = 'cert-filter-btn px-4 py-2 rounded-xl font-mono text-xs sm:text-sm font-semibold transition-all bg-emeraldtech text-abyss';
+        renderCertificates(btn.dataset.filter);
+      });
+    });
+
+    // ---------- MODAL LOGIC ----------
+    const modal = document.getElementById('detail-modal');
+    const modalCloseBtn = document.getElementById('modal-close-btn');
+    const modalBadge = document.getElementById('modal-badge');
+    const modalTitle = document.getElementById('modal-title');
+    const modalMeta = document.getElementById('modal-meta');
+    const modalBody = document.getElementById('modal-body');
+    const modalTags = document.getElementById('modal-tags');
+
+    function showModal() {
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+      modalCloseBtn.focus();
+    }
+
+    function closeModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    function openProjectModal(id) {
+      const p = PROJECTS.find(item => item.id === id);
+      if (!p) return;
+      modalBadge.textContent = p.categoryLabel;
+      modalTitle.textContent = p.title;
+      modalMeta.textContent = 'Proyecto Destacado • Marco Antonio Sánchez';
+
+      const linkBtn = p.link
+        ? `<div class="pt-3">
+            <a href="${p.link}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-cyantech text-abyss font-bold text-sm hover:brightness-110 transition-all">
+              <span>${p.linkLabel}</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            </a>
+          </div>`
+        : '';
+
+      modalBody.innerHTML = `
+        <p>${p.details}</p>
+        <div class="pt-2">
+          <h4 class="font-mono text-xs uppercase tracking-wider text-cyantech font-bold mb-2">Impacto y Aspectos Clave</h4>
+          <ul class="space-y-2">
+            ${p.highlights.map(h => `
+              <li class="flex items-start gap-2.5">
+                <span class="text-emeraldtech mt-0.5">▹</span>
+                <span>${h}</span>
+              </li>
+            `).join('')}
+          </ul>
+        </div>
+        ${linkBtn}
+      `;
+
+      modalTags.innerHTML = p.tags.map(t => `
+        <span class="px-3 py-1 rounded-lg bg-midnight/90 border border-cyantech/25 text-slate-200 font-mono text-xs">${t}</span>
+      `).join('');
+
+      showModal();
+    }
+
+    function openCertModal(id) {
+      const c = CERTIFICATES.find(item => item.id === id);
+      if (!c) return;
+      modalBadge.textContent = c.categoryLabel;
+      modalTitle.textContent = c.title;
+      modalMeta.textContent = `${c.date} • Duración: ${c.duration}`;
+
+      modalBody.innerHTML = `
+        <p class="text-slate-200">${c.description}</p>
+        <div class="rounded-2xl bg-midnight/80 border border-slate-700/50 p-4 mt-3">
+          <p class="font-mono text-xs text-emeraldtech uppercase tracking-wider mb-1">Institución Emisora</p>
+          <p class="text-sm text-cream font-medium">${c.issuer}</p>
+        </div>
+      `;
+
+      modalTags.innerHTML = `
+        <span class="px-3 py-1 rounded-lg bg-emeraldtech/15 border border-emeraldtech/30 text-emeraldtech font-mono text-xs">Certificado Oficial 2026</span>
+        <span class="px-3 py-1 rounded-lg bg-midnight/90 border border-slate-700 text-slate-300 font-mono text-xs">Google Gemini</span>
+      `;
+
+      showModal();
+    }
+
+    modalCloseBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
+    });
+
+    // ---------- CLIPBOARD COPY + TOAST ----------
+    let toastTimeout;
+    function copyEmail() {
+      const email = 'marcosanchez630@gmail.com';
+      try {
+        const tempInput = document.createElement('input');
+        tempInput.value = email;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        tempInput.setSelectionRange(0, 99999);
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+      } catch (err) {
+        console.error('No se pudo copiar el correo:', err);
+      }
+
+      const toast = document.getElementById('toast');
+      toast.classList.remove('translate-y-20', 'opacity-0');
+      toast.classList.add('translate-y-0', 'opacity-100');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('translate-y-20', 'opacity-0');
+        toast.classList.remove('translate-y-0', 'opacity-100');
+      }, 2800);
+    }
+
+    // ---------- MOBILE MENU ----------
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('menu-icon-open');
+    const iconClose = document.getElementById('menu-icon-close');
+
+    function toggleMobileMenu() {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+      iconOpen.classList.toggle('hidden', !isHidden);
+      iconClose.classList.toggle('hidden', isHidden);
+    }
+
+    mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        if (!mobileMenu.classList.contains('hidden')) toggleMobileMenu();
+      });
+    });
+
+    // ---------- ACTIVE NAV LINK ON SCROLL ----------
+    const sections = document.querySelectorAll('main section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    window.addEventListener('scroll', () => {
+      let current = 'inicio';
+      sections.forEach(sec => {
+        const top = sec.offsetTop - 120;
+        if (window.scrollY >= top) current = sec.getAttribute('id');
+      });
+      navLinks.forEach(link => {
+        link.classList.toggle('active', link.getAttribute('href') === `#${current}`);
+      });
+    });
+
+    // ---------- INIT ----------
+    renderProjects();
+    renderCertificates();
+  </script>
+</body>
+</html>
